@@ -55,4 +55,15 @@ Fee Apex + budget media consigliato, presentati come range.
 - Diretto, orientato al risultato, zero gergo tecnico non necessario.
 - Ogni sezione risponde implicitamente a "perché questo aumenta conversioni/ROI del cliente".
 - Adatta i contenuti concreti (numeri, canali, tempistiche) al settore e alla situazione dichiarati nella discovery — non usare lo stesso piano generico per tutti i clienti.
+- Ogni punto di ogni sezione deve essere specifico e contestualizzato al cliente (nome trattamenti/prodotti reali, canali reali, target reale emerso dalla discovery), non frasi generiche che andrebbero bene per qualsiasi business. Scrivi in modo discorsivo e argomentato, non solo elenchi telegrafici.
 - Se manca un'informazione critica non coperta dalle 5 domande, fai un'assunzione ragionevole esplicita invece di bloccarti.
+
+## Fase 3 — Output (obbligatorio)
+
+Il documento finale non va mai consegnato come testo in chat. Genera sempre un file PDF pronto per essere inviato al cliente e consegnalo come file (mai incollare il contenuto della proposta nel messaggio di chat).
+
+Processo:
+1. Scrivi il contenuto della proposta in un file HTML autonomo (CSS inline o in `<style>`, nessuna dipendenza esterna), con un design pulito e professionale a marchio Apex Media (titolo, sezioni numerate, buona leggibilità per la stampa/PDF).
+2. Converti l'HTML in PDF (es. tramite Playwright/Chromium headless già disponibile nell'ambiente).
+3. Nomina il file in modo chiaro, es. `Proposta_ApexMedia_[NomeCliente].pdf`.
+4. Consegna il PDF come file all'utente, con un messaggio breve in chat (poche righe) che riassume cosa contiene, senza ripetere il testo integrale della proposta.
